@@ -15,6 +15,7 @@ class AssetStore:
         self.portraits = {}
         self.tiles = {}
         self.icons = {}
+        self.explosion_frames = []
         self.backgrounds = {}
         self.background = None
         self.fonts = {}
@@ -145,6 +146,61 @@ class AssetStore:
         self.animations["boss_masuj"] = n
         self.flipped_animations["boss_masuj"] = f
 
+        kamil_states = {
+            "idle": 24,
+            "walk": 24,
+            "rush": 24,
+            "intro": 24,
+            "attack_thunder": 24,
+            "attack_bandana": 24,
+            "hurt": 24,
+            "death": 24,
+        }
+        n, f = self._load_anim_group("BossKamil", kamil_states)
+        self.animations["boss_kamil"] = n
+        self.flipped_animations["boss_kamil"] = f
+        self.portraits["boss_kamil"] = self._load_img("BossKamil", "portrait.png")
+
+        # Level 3 Rock-Punk Club enemies (3 Punks x 24 distinct sprites per action)
+        punk_runner_states = {
+            "idle": 24,
+            "walk": 24,
+            "rush": 24,
+            "attack_bat": 24,
+            "hurt": 24,
+            "death": 24,
+        }
+        n, f = self._load_anim_group("EnemyPunkRunner", punk_runner_states)
+        self.animations["punk_runner"] = n
+        self.flipped_animations["punk_runner"] = f
+
+        punk_brawler_states = {
+            "idle": 24,
+            "walk": 24,
+            "attack_melee": 24,
+            "attack_throw": 24,
+            "hurt": 24,
+            "death": 24,
+        }
+        n, f = self._load_anim_group("EnemyPunkBrawler", punk_brawler_states)
+        self.animations["punk_brawler"] = n
+        self.flipped_animations["punk_brawler"] = f
+
+        punk_molotov_states = {
+            "idle": 24,
+            "walk": 24,
+            "attack_throw": 24,
+            "attack_melee": 24,
+            "hurt": 24,
+            "death": 24,
+        }
+        n, f = self._load_anim_group("EnemyPunkMolotov", punk_molotov_states)
+        self.animations["punk_molotov"] = n
+        self.flipped_animations["punk_molotov"] = f
+
+        self.icons["molotov"] = self._load_img("EnemyPunkMolotov", "molotov_proj.png")
+        self.explosion_frames = [self._load_img("EnemyPunkMolotov", f"explosion_{k}.png") for k in range(8)]
+
         # Collectibles, projectiles & HUD icons
         self.icons["money"] = self._load_img("Points", "Money_clean.png")
         self.icons["health"] = self._load_img("Points", "Health_clean.png")
@@ -159,6 +215,7 @@ class AssetStore:
         for bg_key, filename in (
             ("szopa", "Szopa_Background_blurred.png"),
             ("plaza", "Plaza_Background_blurred.png"),
+            ("klub", "Klub_Background_blurred.png"),
         ):
             bg = self._load_img("Background", filename)
             if bg.get_height() != SCREEN_H:
@@ -181,6 +238,12 @@ class AssetStore:
             "parawan_platform",
             "cooler_crate",
             "breakwater_floor",
+            "club_floor_top",
+            "club_floor_fill",
+            "club_truss",
+            "club_amp_platform",
+            "club_amp_crate",
+            "club_stage_floor",
         ):
             self.tiles[tile_name] = self._load_img("Tiles", f"{tile_name}.png")
 

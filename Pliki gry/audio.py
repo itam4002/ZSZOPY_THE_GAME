@@ -31,6 +31,8 @@ class SoundManager:
         "explosion",
         "mewa",
         "fire",
+        "guitar_thunder",
+        "bandana_whip",
     )
 
     def __init__(self):

@@ -458,9 +458,9 @@ class MasujBoss:
 
     def _get_anim(self):
         if self.state == "death":
-            return "death", min(23, int(self.death_timer * 20.0))
+            return "death", min(23, int(self.death_timer * 24.0))
         if self.state == "prometheus":
-            return "prometeusz", int(self.anim_timer * 28.0) % 24
+            return "prometeusz", int(self.anim_timer * 24.0) % 24
         if self.hurt_timer > 0.0:
             h_prog = max(0.0, min(0.999, 1.0 - (self.hurt_timer / 0.16)))
             return "hurt", min(23, int(h_prog * 24))
@@ -474,9 +474,9 @@ class MasujBoss:
             prog = max(0.0, min(0.999, 1.0 - (self.state_timer / 0.74)))
             return "attack_booze", min(23, int(prog * 24))
         if self.state == "stagger_charge":
-            return "attack_charge", int(self.anim_timer * 34.0) % 24
+            return "attack_charge", int(self.anim_timer * 24.0) % 24
         if abs(self.vx) > 15:
-            return "walk", int(self.anim_timer * 30.0) % 24
+            return "walk", int(self.anim_timer * 24.0) % 24
         return "idle", int(self.anim_timer * 24.0) % 24
 
     def draw_tent(self, surface, assets, cam_x, cam_y):

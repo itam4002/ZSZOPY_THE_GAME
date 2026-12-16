@@ -326,7 +326,7 @@ class OrzelBoss:
 
     def _get_anim(self):
         if not self.alive:
-            return "death", min(23, int(self.death_timer * 20.0))
+            return "death", min(23, int(self.death_timer * 24.0))
         if self.hurt_timer > 0:
             h_prog = max(0.0, min(0.999, 1.0 - (self.hurt_timer / 0.16)))
             return "hurt", min(23, int(h_prog * 24))
@@ -337,12 +337,12 @@ class OrzelBoss:
             prog = max(0.0, min(0.999, 1.0 - (self.state_timer / 0.85)))
             return "attack_lut", min(23, int(prog * 24))
         if self.state in ("intro_drop", "fly_up"):
-            return "fly", int(self.anim_timer * 32.0) % 24
+            return "fly", int(self.anim_timer * 24.0) % 24
         if self.state == "dive":
-            return "dive", int(self.anim_timer * 28.0) % 24
+            return "dive", int(self.anim_timer * 24.0) % 24
         if abs(self.vx) > 15:
-            return "walk", int(self.anim_timer * 28.0) % 24
-        return "idle", int(self.anim_timer * 22.0) % 24
+            return "walk", int(self.anim_timer * 24.0) % 24
+        return "idle", int(self.anim_timer * 24.0) % 24
 
     def draw(self, surface, assets, cam_x, cam_y):
         if self.state == "waiting":

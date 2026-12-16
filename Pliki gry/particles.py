@@ -107,13 +107,40 @@ class SpeechBubble:
         surface.blit(txt, (bx + pad_x, by + pad_y))
 
 
+class SpriteBlast:
+    """Short animated pixel-art explosion burst rendered in world space (e.g. Molotov impact)."""
+
+    def __init__(self, x, y, life=0.38):
+        self.x = float(x)
+        self.y = float(y)
+        self.life = life
+        self.max_life = life
+
+    def update(self, dt):
+        self.life -= dt
+
+    def draw(self, surface, assets, cam_x, cam_y):
+        if self.life <= 0:
+            return
+        frames = getattr(assets, "explosion_frames", None)
+        if not frames:
+            return
+        prog = max(0.0, min(0.999, 1.0 - (self.life / max(0.01, self.max_life))))
+        idx = min(len(frames) - 1, int(prog * len(frames)))
+        fr = frames[idx]
+        px = int(self.x - cam_x - fr.get_width() // 2)
+        py = int(self.y - cam_y - fr.get_height() + 26)
+        surface.blit(fr, (px, py))
+
+
 class EffectManager:
-    """Manages active particles, floating text, speech bubbles, and screen shake."""
+    """Manages active particles, floating text, speech bubbles, blast sprites, and screen shake."""
 
     def __init__(self):
         self.particles = []
         self.texts = []
         self.bubbles = []
+        self.blasts = []
         self.shake_timer = 0.0
         self.shake_power = 0
 
@@ -129,6 +156,9 @@ class EffectManager:
 
     def spawn_dust(self, x, y, count=6):
         self.spawn_burst(x, y, (196, 184, 162), count=count, speed=95, size=5, life=0.35, gravity=80.0)
+
+    def spawn_blast(self, x, y, life=0.38):
+        self.blasts.append(SpriteBlast(x, y, life=life))
 
     def add_text(self, x, y, text, color, size=20, life=0.85):
         self.texts.append(FloatingText(x, y, text, color, life=life, size=size))
@@ -152,6 +182,10 @@ class EffectManager:
             t.update(dt)
         self.texts = [t for t in self.texts if t.life > 0]
 
+        for bl in self.blasts:
+            bl.update(dt)
+        self.blasts = [bl for bl in self.blasts if bl.life > 0]
+
         fmap = follow_map or {}
         for b in self.bubbles:
             pos = fmap.get(b.tag)
@@ -166,6 +200,8 @@ class EffectManager:
         return random.randint(-p, p), random.randint(-p, p)
 
     def draw(self, surface, assets, cam_x, cam_y):
+        for bl in self.blasts:
+            bl.draw(surface, assets, cam_x, cam_y)
         for p in self.particles:
             p.draw(surface, cam_x, cam_y)
         for t in self.texts:

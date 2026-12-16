@@ -230,7 +230,7 @@ class StaraBaba(BaseEnemy):
 
     def _get_anim(self):
         if self.state == "death":
-            return "death", min(23, int(self.death_timer * 26))
+            return "death", min(23, int(self.death_timer * 24.0))
         if self.state == "hurt" or self.paralyze_timer > 0.0:
             if self.paralyze_timer > 0.0:
                 return "hurt", int(self.anim_timer * 24.0) % 24
@@ -243,8 +243,8 @@ class StaraBaba(BaseEnemy):
             prog = max(0.0, min(0.999, 1.0 - (self.state_timer / 0.45)))
             return "attack_insult", min(23, int(prog * 24))
         if abs(self.vx) > 12:
-            return "walk", int(self.anim_timer * 30.0) % 24
-        return "idle", int(self.anim_timer * 22.0) % 24
+            return "walk", int(self.anim_timer * 24.0) % 24
+        return "idle", int(self.anim_timer * 24.0) % 24
 
     def draw(self, surface, assets, cam_x, cam_y):
         state, idx = self._get_anim()

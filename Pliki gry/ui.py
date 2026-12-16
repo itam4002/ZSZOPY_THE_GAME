@@ -123,11 +123,11 @@ class GameUI:
             assets,
             16,
             True,
-            "PRZEWIJAJ POSTACIE NA SUWAKU (A/D lub < / >) I WYBIERZ ROZDZIAŁ (1/2)",
+            "PRZEWIJAJ POSTACIE NA SUWAKU (A/D lub < / >) I WYBIERZ ROZDZIAŁ (1/2/3)",
             COL_WHITE,
             SCREEN_W // 2,
             56,
-            780,
+            820,
             center=True,
         )
 
@@ -146,10 +146,11 @@ class GameUI:
             ),
         )
 
-        # Chapter selector pills (y=84..118)
+        # Chapter selector pills (y=84..118) supporting 3 chapters cleanly centered
         self.level_rects.clear()
-        pill_w, pill_h, pill_gap = 340, 34, 18
-        pill_x0 = (SCREEN_W - (pill_w * 2 + pill_gap)) // 2
+        n_lvls = len(LEVEL_ORDER)
+        pill_w, pill_h, pill_gap = (330, 34, 16) if n_lvls >= 3 else (340, 34, 18)
+        pill_x0 = (SCREEN_W - (pill_w * n_lvls + pill_gap * (n_lvls - 1))) // 2
         for i, lid in enumerate(LEVEL_ORDER):
             lcfg = LEVELS[lid]
             is_lvl = lid == selected_level
@@ -456,17 +457,24 @@ class GameUI:
         # Top-right objective & controls
         boss = level.boss
         is_plaza = level.level_id == "plaza"
+        is_klub = level.level_id == "klub"
+        is_kamil = getattr(boss, "is_kamil", False)
         if boss.active and boss.alive:
-            if is_plaza and boss.is_prometheus:
+            if is_kamil:
+                obj_txt = "FINAŁ: KAMIL DESTINY!"
+            elif is_plaza and boss.is_prometheus:
                 obj_txt = f"PROMETEUSZ: UNIKAJ OGNIA ({boss.prometheus_timer:.1f}s)!"
             elif is_plaza and getattr(boss, "prometheus_used", False):
                 obj_txt = "DOBIJ MASUJA!"
             else:
                 obj_txt = "WALKA Z BOSSEM!"
         elif not boss.alive:
-            obj_txt = "MASUJ POKONANY!" if is_plaza else "ORZEŁ POKONANY!"
+            if is_kamil:
+                obj_txt = "KAMIL DESTINY POKONANY!"
+            else:
+                obj_txt = "MASUJ POKONANY!" if is_plaza else "ORZEŁ POKONANY!"
         else:
-            enemy_label = "WROGOWIE PLAŻY" if is_plaza else "STARE BABY"
+            enemy_label = "PUNKI" if is_klub else ("WROGOWIE PLAŻY" if is_plaza else "STARE BABY")
             obj_txt = f"{enemy_label}: {enemies_left}  |  IDŹ W PRAWO"
 
         sound_state = "WYCISZ" if muted else f"{volume_pct}%"
@@ -485,7 +493,16 @@ class GameUI:
 
         # Boss Health Bar
         if boss.active and boss.alive:
-            if is_plaza:
+            if is_kamil:
+                boss_title = "OSTATNI BOSS: KAMIL DESTINY"
+                if boss.fury_ratio >= 0.15:
+                    fury_pct = int(round((boss.tempo_mult - 1.0) * 100))
+                    boss_title += f"  [FURIA MATURZYSTY: +{fury_pct}%]"
+                ratio = max(0.0, boss.hp / float(boss.max_hp))
+                bar_col = (228, 46, 54) if boss.fury_ratio < 0.55 else (255, 166, 38)
+                border_col = COL_GOLD if boss.fury_ratio >= 0.34 else (228, 46, 54)
+                val_txt = f"{boss.hp} / {boss.max_hp} HP"
+            elif is_plaza:
                 if boss.is_prometheus:
                     boss_title = f"MASUJ PROMETEUSZ — UNIKAJ OGNIA! ({boss.prometheus_timer:.1f}s)"
                     ratio = max(0.0, boss.prometheus_timer / 20.0)
@@ -544,13 +561,15 @@ class GameUI:
             return
 
         is_plaza = level.level_id == "plaza"
+        is_kamil = getattr(level.boss, "is_kamil", False)
         if mode == "VICTORY":
             _draw_text_shadow(surface, title_font, "ZWYCIĘSTWO!", COL_GOLD, SCREEN_W // 2, 120, center=True)
-            win_msg = (
-                "Boss Masuj pokonany! Plaża nad Bałtykiem uratowana!"
-                if is_plaza
-                else "Orzeł Ubrany w Jeans pokonany! Szopa uratowana!"
-            )
+            if is_kamil:
+                win_msg = "Kamil Destiny pokonany! Scena rockowa należy do ZSZOPY!"
+            elif is_plaza:
+                win_msg = "Boss Masuj pokonany! Plaża nad Bałtykiem uratowana!"
+            else:
+                win_msg = "Orzeł Ubrany w Jeans pokonany! Szopa uratowana!"
             _draw_fitted_text(surface, assets, 24, True, win_msg, COL_CYAN, SCREEN_W // 2, 190, SCREEN_W - 80, center=True)
         else:
             _draw_text_shadow(surface, title_font, "KONIEC GRY", COL_RED, SCREEN_W // 2, 125, center=True)
@@ -573,8 +592,10 @@ class GameUI:
         _draw_text_shadow(surface, info_font, stat1, COL_WHITE, SCREEN_W // 2, box.y + 94, center=True)
         _draw_text_shadow(surface, info_font, stat2, COL_MUTED, SCREEN_W // 2, box.y + 134, center=True)
 
-        if mode == "VICTORY" and not is_plaza:
+        if mode == "VICTORY" and level.level_id == "szopa" and not is_kamil:
             prompt = "[ENTER / N] Rozdział 2: Plaża nad Bałtykiem   |   [R] Powtórz   |   [C] Menu   |   [ESC] Wyjdź"
+        elif mode == "VICTORY" and level.level_id == "plaza" and not is_kamil:
+            prompt = "[ENTER / N] Rozdział 3: Klub Punkowy   |   [R] Powtórz   |   [C] Menu   |   [ESC] Wyjdź"
         else:
             prompt = "[ENTER / R] Zagraj ponownie   |   [C] Zmień postać   |   [F] Ekran   |   [ESC] Wyjdź"
         _draw_fitted_text(surface, assets, 21, True, prompt, COL_WHITE, SCREEN_W // 2, 515, SCREEN_W - 60, center=True)

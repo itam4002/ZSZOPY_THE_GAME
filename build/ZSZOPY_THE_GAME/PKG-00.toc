@@ -164,30 +164,6 @@
   ('python3.9/lib-dynload/pyexpat.cpython-39-darwin.so',
    '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload/pyexpat.cpython-39-darwin.so',
    'EXTENSION'),
-  ('python3.9/lib-dynload/_multibytecodec.cpython-39-darwin.so',
-   '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload/_multibytecodec.cpython-39-darwin.so',
-   'EXTENSION'),
-  ('python3.9/lib-dynload/_codecs_jp.cpython-39-darwin.so',
-   '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload/_codecs_jp.cpython-39-darwin.so',
-   'EXTENSION'),
-  ('python3.9/lib-dynload/_codecs_kr.cpython-39-darwin.so',
-   '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload/_codecs_kr.cpython-39-darwin.so',
-   'EXTENSION'),
-  ('python3.9/lib-dynload/_codecs_iso2022.cpython-39-darwin.so',
-   '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload/_codecs_iso2022.cpython-39-darwin.so',
-   'EXTENSION'),
-  ('python3.9/lib-dynload/_codecs_cn.cpython-39-darwin.so',
-   '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload/_codecs_cn.cpython-39-darwin.so',
-   'EXTENSION'),
-  ('python3.9/lib-dynload/_codecs_tw.cpython-39-darwin.so',
-   '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload/_codecs_tw.cpython-39-darwin.so',
-   'EXTENSION'),
-  ('python3.9/lib-dynload/_codecs_hk.cpython-39-darwin.so',
-   '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload/_codecs_hk.cpython-39-darwin.so',
-   'EXTENSION'),
-  ('python3.9/lib-dynload/_heapq.cpython-39-darwin.so',
-   '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload/_heapq.cpython-39-darwin.so',
-   'EXTENSION'),
   ('pygame/imageext.cpython-39-darwin.so',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/.venv/lib/python3.9/site-packages/pygame/imageext.cpython-39-darwin.so',
@@ -299,14 +275,30 @@
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/.venv/lib/python3.9/site-packages/pygame/base.cpython-39-darwin.so',
    'EXTENSION'),
-  ('pygame/.dylibs/libSDL2-2.0.0.dylib',
-   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
-   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib',
-   'BINARY'),
-  ('pygame/.dylibs/libjpeg.62.3.0.dylib',
-   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
-   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libjpeg.62.3.0.dylib',
-   'BINARY'),
+  ('python3.9/lib-dynload/_multibytecodec.cpython-39-darwin.so',
+   '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload/_multibytecodec.cpython-39-darwin.so',
+   'EXTENSION'),
+  ('python3.9/lib-dynload/_codecs_jp.cpython-39-darwin.so',
+   '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload/_codecs_jp.cpython-39-darwin.so',
+   'EXTENSION'),
+  ('python3.9/lib-dynload/_codecs_kr.cpython-39-darwin.so',
+   '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload/_codecs_kr.cpython-39-darwin.so',
+   'EXTENSION'),
+  ('python3.9/lib-dynload/_codecs_iso2022.cpython-39-darwin.so',
+   '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload/_codecs_iso2022.cpython-39-darwin.so',
+   'EXTENSION'),
+  ('python3.9/lib-dynload/_codecs_cn.cpython-39-darwin.so',
+   '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload/_codecs_cn.cpython-39-darwin.so',
+   'EXTENSION'),
+  ('python3.9/lib-dynload/_codecs_tw.cpython-39-darwin.so',
+   '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload/_codecs_tw.cpython-39-darwin.so',
+   'EXTENSION'),
+  ('python3.9/lib-dynload/_codecs_hk.cpython-39-darwin.so',
+   '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload/_codecs_hk.cpython-39-darwin.so',
+   'EXTENSION'),
+  ('python3.9/lib-dynload/_heapq.cpython-39-darwin.so',
+   '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload/_heapq.cpython-39-darwin.so',
+   'EXTENSION'),
   ('pygame/.dylibs/libSDL2_image-2.0.0.dylib',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libSDL2_image-2.0.0.dylib',
@@ -314,6 +306,14 @@
   ('pygame/.dylibs/libpng16.16.dylib',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libpng16.16.dylib',
+   'BINARY'),
+  ('pygame/.dylibs/libSDL2-2.0.0.dylib',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib',
+   'BINARY'),
+  ('pygame/.dylibs/libjpeg.62.3.0.dylib',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libjpeg.62.3.0.dylib',
    'BINARY'),
   ('pygame/.dylibs/libSDL2_mixer-2.0.0.dylib',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
@@ -327,10 +327,6 @@
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libfreetype.6.dylib',
    'BINARY'),
-  ('pygame/.dylibs/libwebp.7.dylib',
-   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
-   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libwebp.7.dylib',
-   'BINARY'),
   ('pygame/.dylibs/libz.1.2.11.zlib-ng.dylib',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libz.1.2.11.zlib-ng.dylib',
@@ -339,9 +335,29 @@
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libtiff.5.8.0.dylib',
    'BINARY'),
+  ('pygame/.dylibs/libwebp.7.dylib',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libwebp.7.dylib',
+   'BINARY'),
   ('pygame/.dylibs/libsharpyuv.0.dylib',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libsharpyuv.0.dylib',
+   'BINARY'),
+  ('pygame/.dylibs/libmpg123.0.dylib',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libmpg123.0.dylib',
+   'BINARY'),
+  ('pygame/.dylibs/libmodplug.1.dylib',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libmodplug.1.dylib',
+   'BINARY'),
+  ('pygame/.dylibs/libopus.0.dylib',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libopus.0.dylib',
+   'BINARY'),
+  ('pygame/.dylibs/libfluidsynth.3.1.1.dylib',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libfluidsynth.3.1.1.dylib',
    'BINARY'),
   ('pygame/.dylibs/libopusfile.0.dylib',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
@@ -351,37 +367,25 @@
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libogg.0.8.5.dylib',
    'BINARY'),
-  ('pygame/.dylibs/libvorbisfile.3.3.8.dylib',
-   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
-   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libvorbisfile.3.3.8.dylib',
-   'BINARY'),
-  ('pygame/.dylibs/libopus.0.dylib',
-   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
-   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libopus.0.dylib',
-   'BINARY'),
-  ('pygame/.dylibs/libmodplug.1.dylib',
-   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
-   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libmodplug.1.dylib',
-   'BINARY'),
-  ('pygame/.dylibs/libfluidsynth.3.1.1.dylib',
-   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
-   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libfluidsynth.3.1.1.dylib',
-   'BINARY'),
   ('pygame/.dylibs/libFLAC.8.dylib',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libFLAC.8.dylib',
    'BINARY'),
-  ('pygame/.dylibs/libmpg123.0.dylib',
+  ('pygame/.dylibs/libvorbisfile.3.3.8.dylib',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
-   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libmpg123.0.dylib',
+   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libvorbisfile.3.3.8.dylib',
    'BINARY'),
   ('pygame/.dylibs/libbrotlidec.1.0.9.dylib',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libbrotlidec.1.0.9.dylib',
    'BINARY'),
-  ('pygame/.dylibs/libvorbis.0.4.9.dylib',
+  ('pygame/.dylibs/libintl.8.dylib',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
-   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libvorbis.0.4.9.dylib',
+   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libintl.8.dylib',
+   'BINARY'),
+  ('pygame/.dylibs/libglib-2.0.0.dylib',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libglib-2.0.0.dylib',
    'BINARY'),
   ('pygame/.dylibs/libgthread-2.0.0.dylib',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
@@ -391,13 +395,9 @@
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libsndfile.1.0.34.dylib',
    'BINARY'),
-  ('pygame/.dylibs/libglib-2.0.0.dylib',
+  ('pygame/.dylibs/libvorbis.0.4.9.dylib',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
-   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libglib-2.0.0.dylib',
-   'BINARY'),
-  ('pygame/.dylibs/libintl.8.dylib',
-   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
-   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libintl.8.dylib',
+   'GAME/.venv/lib/python3.9/site-packages/pygame/.dylibs/libvorbis.0.4.9.dylib',
    'BINARY'),
   ('pygame/.dylibs/libbrotlicommon.1.0.9.dylib',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
@@ -414,6 +414,10 @@
   ('Dzwieki/attack_n.wav',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/Dzwieki/attack_n.wav',
+   'DATA'),
+  ('Dzwieki/bandana_whip.wav',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Dzwieki/bandana_whip.wav',
    'DATA'),
   ('Dzwieki/batman.wav',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
@@ -448,6 +452,10 @@
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/Dzwieki/gameover.wav',
    'DATA'),
+  ('Dzwieki/guitar_thunder.wav',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Dzwieki/guitar_thunder.wav',
+   'DATA'),
   ('Dzwieki/heal.wav',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE GAME/Dzwieki/heal.wav',
    'DATA'),
@@ -475,6 +483,10 @@
   ('Dzwieki/viking.wav',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/Dzwieki/viking.wav',
+   'DATA'),
+  ('Tekstury/Background/Klub_Background_blurred.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/Background/Klub_Background_blurred.png',
    'DATA'),
   ('Tekstury/Background/Plaza_Background_blurred.png',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
@@ -2600,6 +2612,778 @@
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/Tekstury/Boss/walk_9.png',
    'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_0.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_1.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_10.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_11.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_12.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_13.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_14.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_15.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_16.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_17.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_18.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_19.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_2.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_20.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_21.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_22.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_23.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_3.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_4.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_5.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_6.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_7.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_8.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_bandana_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_bandana_9.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_0.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_1.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_10.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_11.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_12.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_13.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_14.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_15.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_16.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_17.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_18.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_19.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_2.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_20.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_21.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_22.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_23.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_3.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_4.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_5.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_6.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_7.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_8.png',
+   'DATA'),
+  ('Tekstury/BossKamil/attack_thunder_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/attack_thunder_9.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_0.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_1.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_10.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_11.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_12.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_13.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_14.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_15.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_16.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_17.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_18.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_19.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_2.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_20.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_21.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_22.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_23.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_3.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_4.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_5.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_6.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_7.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_8.png',
+   'DATA'),
+  ('Tekstury/BossKamil/death_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/death_9.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_0.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_1.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_10.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_11.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_12.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_13.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_14.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_15.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_16.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_17.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_18.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_19.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_2.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_20.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_21.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_22.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_23.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_3.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_4.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_5.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_6.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_7.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_8.png',
+   'DATA'),
+  ('Tekstury/BossKamil/hurt_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/hurt_9.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_0.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_1.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_10.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_11.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_12.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_13.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_14.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_15.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_16.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_17.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_18.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_19.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_2.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_20.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_21.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_22.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_23.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_3.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_4.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_5.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_6.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_7.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_8.png',
+   'DATA'),
+  ('Tekstury/BossKamil/idle_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/idle_9.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_0.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_1.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_10.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_11.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_12.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_13.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_14.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_15.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_16.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_17.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_18.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_19.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_2.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_20.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_21.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_22.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_23.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_3.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_4.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_5.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_6.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_7.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_8.png',
+   'DATA'),
+  ('Tekstury/BossKamil/intro_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/intro_9.png',
+   'DATA'),
+  ('Tekstury/BossKamil/portrait.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/portrait.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_0.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_1.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_10.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_11.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_12.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_13.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_14.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_15.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_16.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_17.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_18.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_19.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_2.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_20.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_21.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_22.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_23.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_3.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_4.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_5.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_6.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_7.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_8.png',
+   'DATA'),
+  ('Tekstury/BossKamil/rush_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/rush_9.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_0.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_1.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_10.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_11.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_12.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_13.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_14.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_15.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_16.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_17.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_18.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_19.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_2.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_20.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_21.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_22.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_23.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_3.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_4.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_5.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_6.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_7.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_8.png',
+   'DATA'),
+  ('Tekstury/BossKamil/walk_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/BossKamil/walk_9.png',
+   'DATA'),
   ('Tekstury/BossMasuj/attack_booze_0.png',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/Tekstury/BossMasuj/attack_booze_0.png',
@@ -2887,26 +3671,6 @@
   ('Tekstury/BossMasuj/attack_szlug_9.png',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/Tekstury/BossMasuj/attack_szlug_9.png',
-   'DATA'),
-  ('Tekstury/BossMasuj/attack_throw_0.png',
-   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
-   'GAME/Tekstury/BossMasuj/attack_throw_0.png',
-   'DATA'),
-  ('Tekstury/BossMasuj/attack_throw_1.png',
-   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
-   'GAME/Tekstury/BossMasuj/attack_throw_1.png',
-   'DATA'),
-  ('Tekstury/BossMasuj/attack_throw_2.png',
-   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
-   'GAME/Tekstury/BossMasuj/attack_throw_2.png',
-   'DATA'),
-  ('Tekstury/BossMasuj/attack_throw_3.png',
-   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
-   'GAME/Tekstury/BossMasuj/attack_throw_3.png',
-   'DATA'),
-  ('Tekstury/BossMasuj/attack_throw_4.png',
-   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
-   'GAME/Tekstury/BossMasuj/attack_throw_4.png',
    'DATA'),
   ('Tekstury/BossMasuj/death_0.png',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
@@ -5023,6 +5787,1770 @@
   ('Tekstury/EnemyMewa/poop_9.png',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/Tekstury/EnemyMewa/poop_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_melee_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_melee_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/attack_throw_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/attack_throw_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/death_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/death_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/hurt_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/hurt_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/idle_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/idle_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkBrawler/walk_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkBrawler/walk_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_melee_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_melee_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/attack_throw_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/attack_throw_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/death_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/death_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/explosion_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/explosion_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/explosion_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/explosion_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/explosion_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/explosion_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/explosion_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/explosion_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/explosion_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/explosion_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/explosion_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/explosion_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/explosion_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/explosion_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/explosion_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/explosion_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/hurt_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/hurt_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/idle_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/idle_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/molotov_proj.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/molotov_proj.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkMolotov/walk_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkMolotov/walk_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/attack_bat_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/attack_bat_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/death_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/death_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/hurt_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/hurt_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/idle_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/idle_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/rush_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/rush_9.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_0.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_0.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_1.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_1.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_10.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_10.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_11.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_11.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_12.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_12.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_13.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_13.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_14.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_14.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_15.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_15.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_16.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_16.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_17.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_17.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_18.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_18.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_19.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_19.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_2.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_2.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_20.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_20.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_21.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_21.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_22.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_22.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_23.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_23.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_3.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_3.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_4.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_4.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_5.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_5.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_6.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_6.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_7.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_7.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_8.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_8.png',
+   'DATA'),
+  ('Tekstury/EnemyPunkRunner/walk_9.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/EnemyPunkRunner/walk_9.png',
    'DATA'),
   ('Tekstury/Karol/attack_m_0.png',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
@@ -7359,6 +9887,30 @@
   ('Tekstury/Tiles/breakwater_floor.png',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/Tekstury/Tiles/breakwater_floor.png',
+   'DATA'),
+  ('Tekstury/Tiles/club_amp_crate.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/Tiles/club_amp_crate.png',
+   'DATA'),
+  ('Tekstury/Tiles/club_amp_platform.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/Tiles/club_amp_platform.png',
+   'DATA'),
+  ('Tekstury/Tiles/club_floor_fill.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/Tiles/club_floor_fill.png',
+   'DATA'),
+  ('Tekstury/Tiles/club_floor_top.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/Tiles/club_floor_top.png',
+   'DATA'),
+  ('Tekstury/Tiles/club_stage_floor.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/Tiles/club_stage_floor.png',
+   'DATA'),
+  ('Tekstury/Tiles/club_truss.png',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
+   'GAME/Tekstury/Tiles/club_truss.png',
    'DATA'),
   ('Tekstury/Tiles/cooler_crate.png',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
@@ -10497,12 +13049,12 @@
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE '
    'GAME/build/ZSZOPY_THE_GAME/base_library.zip',
    'DATA'),
-  ('libSDL2-2.0.0.dylib', 'pygame/.dylibs/libSDL2-2.0.0.dylib', 'SYMLINK'),
-  ('libjpeg.62.3.0.dylib', 'pygame/.dylibs/libjpeg.62.3.0.dylib', 'SYMLINK'),
   ('libSDL2_image-2.0.0.dylib',
    'pygame/.dylibs/libSDL2_image-2.0.0.dylib',
    'SYMLINK'),
   ('libpng16.16.dylib', 'pygame/.dylibs/libpng16.16.dylib', 'SYMLINK'),
+  ('libSDL2-2.0.0.dylib', 'pygame/.dylibs/libSDL2-2.0.0.dylib', 'SYMLINK'),
+  ('libjpeg.62.3.0.dylib', 'pygame/.dylibs/libjpeg.62.3.0.dylib', 'SYMLINK'),
   ('libSDL2_mixer-2.0.0.dylib',
    'pygame/.dylibs/libSDL2_mixer-2.0.0.dylib',
    'SYMLINK'),
@@ -10510,36 +13062,36 @@
    'pygame/.dylibs/libSDL2_ttf-2.0.0.dylib',
    'SYMLINK'),
   ('libfreetype.6.dylib', 'pygame/.dylibs/libfreetype.6.dylib', 'SYMLINK'),
-  ('libwebp.7.dylib', 'pygame/.dylibs/libwebp.7.dylib', 'SYMLINK'),
   ('libz.1.2.11.zlib-ng.dylib',
    'pygame/.dylibs/libz.1.2.11.zlib-ng.dylib',
    'SYMLINK'),
   ('libtiff.5.8.0.dylib', 'pygame/.dylibs/libtiff.5.8.0.dylib', 'SYMLINK'),
+  ('libwebp.7.dylib', 'pygame/.dylibs/libwebp.7.dylib', 'SYMLINK'),
   ('libsharpyuv.0.dylib', 'pygame/.dylibs/libsharpyuv.0.dylib', 'SYMLINK'),
-  ('libopusfile.0.dylib', 'pygame/.dylibs/libopusfile.0.dylib', 'SYMLINK'),
-  ('libogg.0.8.5.dylib', 'pygame/.dylibs/libogg.0.8.5.dylib', 'SYMLINK'),
-  ('libvorbisfile.3.3.8.dylib',
-   'pygame/.dylibs/libvorbisfile.3.3.8.dylib',
-   'SYMLINK'),
-  ('libopus.0.dylib', 'pygame/.dylibs/libopus.0.dylib', 'SYMLINK'),
+  ('libmpg123.0.dylib', 'pygame/.dylibs/libmpg123.0.dylib', 'SYMLINK'),
   ('libmodplug.1.dylib', 'pygame/.dylibs/libmodplug.1.dylib', 'SYMLINK'),
+  ('libopus.0.dylib', 'pygame/.dylibs/libopus.0.dylib', 'SYMLINK'),
   ('libfluidsynth.3.1.1.dylib',
    'pygame/.dylibs/libfluidsynth.3.1.1.dylib',
    'SYMLINK'),
+  ('libopusfile.0.dylib', 'pygame/.dylibs/libopusfile.0.dylib', 'SYMLINK'),
+  ('libogg.0.8.5.dylib', 'pygame/.dylibs/libogg.0.8.5.dylib', 'SYMLINK'),
   ('libFLAC.8.dylib', 'pygame/.dylibs/libFLAC.8.dylib', 'SYMLINK'),
-  ('libmpg123.0.dylib', 'pygame/.dylibs/libmpg123.0.dylib', 'SYMLINK'),
+  ('libvorbisfile.3.3.8.dylib',
+   'pygame/.dylibs/libvorbisfile.3.3.8.dylib',
+   'SYMLINK'),
   ('libbrotlidec.1.0.9.dylib',
    'pygame/.dylibs/libbrotlidec.1.0.9.dylib',
    'SYMLINK'),
-  ('libvorbis.0.4.9.dylib', 'pygame/.dylibs/libvorbis.0.4.9.dylib', 'SYMLINK'),
+  ('libintl.8.dylib', 'pygame/.dylibs/libintl.8.dylib', 'SYMLINK'),
+  ('libglib-2.0.0.dylib', 'pygame/.dylibs/libglib-2.0.0.dylib', 'SYMLINK'),
   ('libgthread-2.0.0.dylib',
    'pygame/.dylibs/libgthread-2.0.0.dylib',
    'SYMLINK'),
   ('libsndfile.1.0.34.dylib',
    'pygame/.dylibs/libsndfile.1.0.34.dylib',
    'SYMLINK'),
-  ('libglib-2.0.0.dylib', 'pygame/.dylibs/libglib-2.0.0.dylib', 'SYMLINK'),
-  ('libintl.8.dylib', 'pygame/.dylibs/libintl.8.dylib', 'SYMLINK'),
+  ('libvorbis.0.4.9.dylib', 'pygame/.dylibs/libvorbis.0.4.9.dylib', 'SYMLINK'),
   ('libbrotlicommon.1.0.9.dylib',
    'pygame/.dylibs/libbrotlicommon.1.0.9.dylib',
    'SYMLINK'),

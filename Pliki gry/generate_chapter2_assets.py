@@ -334,21 +334,24 @@ def generate_mewa_and_menel():
     for i in range(N):
         th = 2.0 * math.pi * i / float(N)
         s = math.sin(th)
+        c = math.cos(th)
         src = up_sp if s > 0.33 else (dn_sp if s < -0.33 else mid_sp)
-        dy = -7 - int(round(s * 5.0))
-        ang = s * 4.8
+        dy_f = -7.0 - s * 5.0
+        dx_f = 1.15 * c
+        ang = s * 4.8 + c * 0.9
         save_png_fast(
-            place_bottom_center(src.rotate(ang, resample=Image.BICUBIC, expand=True), CANVAS_M_W, CANVAS_M_H, dy=dy),
+            place_bottom_center(src.rotate(ang, resample=Image.BICUBIC, expand=True), CANVAS_M_W, CANVAS_M_H, dx=dx_f, dy=dy_f),
             os.path.join(mewa_dir, f"fly_{i}.png"),
         )
     poop_sp = _draw_pixel_grid(mewa_poop, pal_mewa, 2)
     for i in range(N):
         u = i / float(N - 1)
         bell = math.sin(u * math.pi)
-        ang = 5.0 * (1.0 - min(1.0, u * 2.2)) - 6.0 * bell
-        dy = -7 + int(round(5.0 * bell))
+        ang = 5.0 * (1.0 - min(1.0, u * 2.2)) - 6.0 * bell - 0.5 * u
+        dy_f = -7.0 + 5.0 * bell + 0.4 * u
+        dx_f = 0.6 * u
         save_png_fast(
-            place_bottom_center(poop_sp.rotate(ang, resample=Image.BICUBIC, expand=True), CANVAS_M_W, CANVAS_M_H, dy=dy),
+            place_bottom_center(poop_sp.rotate(ang, resample=Image.BICUBIC, expand=True), CANVAS_M_W, CANVAS_M_H, dx=dx_f, dy=dy_f),
             os.path.join(mewa_dir, f"poop_{i}.png"),
         )
     for i in range(N):
@@ -585,20 +588,22 @@ def generate_mewa_and_menel():
     throw_b = scale_u(throw_raw)
     CANVAS_W, CANVAS_H = 152, 128
 
-    # 1. IDLE (24 frames)
+    # 1. IDLE (24 distinct frames)
     for i in range(N):
-        s = math.sin(2.0 * math.pi * i / float(N))
-        dy = -int(round(abs(s) * 2.0))
-        sp = idle_b.resize((idle_b.width + (1 if s < -0.3 else 0), idle_b.height + (1 if s > 0.3 else 0)), Image.LANCZOS)
+        th = 2.0 * math.pi * i / float(N)
+        s = math.sin(th)
+        c = math.cos(th)
+        sp = idle_b.rotate(s * 1.4 + c * 0.45, resample=Image.BICUBIC, expand=True)
         save_png_fast(
-            place_bottom_center(sp.rotate(s * 1.4, resample=Image.BICUBIC, expand=True), CANVAS_W, CANVAS_H, dy=dy),
+            place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=0.75 * c, dy=-1.0 + 1.0 * s),
             os.path.join(menel_dir, f"idle_{i}.png"),
         )
 
-    # 2. WALK (24 smooth frames, zero trouser cuts!)
+    # 2. WALK (24 distinct smooth frames, zero trouser cuts!)
     walk_frames = make_run_cycle_sprites(idle_b, walk_b, target_h=walk_b.height, count=N, allow_leg_flip=False)
     for i, (sp, dy) in enumerate(walk_frames):
-        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=1, dy=dy), os.path.join(menel_dir, f"walk_{i}.png"))
+        th = 2.0 * math.pi * i / float(N)
+        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=1.0 + 0.45 * math.sin(th), dy=dy), os.path.join(menel_dir, f"walk_{i}.png"))
 
     # 3. ATTACK BOTTLE (24 frames)
     for i in range(N):
@@ -781,30 +786,32 @@ def generate_masuj_and_tent():
     booze_sp = _chibi_warp_masuj(p3_booze, TARGET_H)
     szlug_sp = _chibi_warp_masuj(p3_szlug, TARGET_H)
 
-    # 1. IDLE (24 smooth swaggering breathing frames)
+    # 1. IDLE (24 distinct swaggering breathing frames)
     for i in range(N):
-        s = math.sin(2.0 * math.pi * i / float(N))
-        dy = -int(round(abs(s) * 2.5))
-        sp = idle_sp.resize((idle_sp.width + (1 if s < -0.3 else 0), idle_sp.height + (1 if s > 0.3 else 0)), Image.LANCZOS)
+        th = 2.0 * math.pi * i / float(N)
+        s = math.sin(th)
+        c = math.cos(th)
+        sp = idle_sp.rotate(s * 1.45 + c * 0.5, resample=Image.BICUBIC, expand=True)
         save_png_fast(
-            place_bottom_center(sp.rotate(s * 1.4, resample=Image.BICUBIC, expand=True), CANVAS_W, CANVAS_H, dy=dy),
+            place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=0.95 * c, dy=-1.4 + 1.4 * s),
             os.path.join(out_dir, f"idle_{i}.png"),
         )
 
-    # 2. WALK (24 fluid stepping frames combining passing stance & wide stride without broken knees!)
+    # 2. WALK (24 distinct fluid stepping frames without broken knees!)
     raw_stride = make_run_cycle_sprites(idle_sp, run_sp, target_h=TARGET_H, count=N, allow_leg_flip=False)
     walk_built = []
     for i in range(N):
+        th = 2.0 * math.pi * i / float(N)
         local = i % 12
         # Smooth passing-leg crossover at frames 0, 11 of each 12-frame half-cycle using right-facing idle_sp!
         if local in (0, 11):
-            lean = -3.0 if local == 0 else -2.2
+            lean = -3.0 + (0.65 * math.cos(th)) + (-0.4 if local == 11 else 0.4)
             sp = idle_sp.rotate(lean, resample=Image.BICUBIC, expand=True)
-            dy = -1
+            dy = -1.0 + 0.45 * math.sin(th)
         else:
             sp, dy = raw_stride[i]
         walk_built.append((sp, dy))
-        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=2, dy=dy), os.path.join(out_dir, f"walk_{i}.png"))
+        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=2.0 + 0.45 * math.cos(th), dy=dy), os.path.join(out_dir, f"walk_{i}.png"))
 
     # 3. TENT EXIT (24 frames emerging smoothly from dark tent shadow into beach sunlight!)
     for i in range(N):
@@ -874,13 +881,14 @@ def generate_masuj_and_tent():
             fr = Image.alpha_composite(fr, _draw_booze_fx(CANVAS_W, CANVAS_H, fx_p))
         save_png_fast(fr, os.path.join(out_dir, f"attack_booze_{i}.png"))
 
-    # 6. ATTACK CHARGE (24 direction-safe drunken brawler sprint frames)
+    # 6. ATTACK CHARGE (24 distinct direction-safe drunken brawler sprint frames)
     for i in range(N):
+        th = 2.0 * math.pi * i / float(N)
         sp, dy = walk_built[i]
-        tilted = sp.rotate(-6.0, resample=Image.BICUBIC, expand=True)
-        jitter = int(round(math.sin(2.0 * math.pi * i / 6.0) * 1.5))
+        tilted = sp.rotate(-6.0 + 0.55 * math.sin(th), resample=Image.BICUBIC, expand=True)
+        jitter = 1.6 * math.sin(2.0 * th) + 0.6 * math.cos(th)
         save_png_fast(
-            place_bottom_center(tilted, CANVAS_W, CANVAS_H, dx=6 + jitter, dy=dy - 1),
+            place_bottom_center(tilted, CANVAS_W, CANVAS_H, dx=6.0 + jitter, dy=dy - 1.0),
             os.path.join(out_dir, f"attack_charge_{i}.png"),
         )
 

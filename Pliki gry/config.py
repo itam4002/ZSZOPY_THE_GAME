@@ -34,7 +34,7 @@ COL_CYAN = (104, 236, 255)
 
 CHAR_ORDER = ("bartek", "tomek", "karol", "mati", "wiciu")
 
-LEVEL_ORDER = ("szopa", "plaza")
+LEVEL_ORDER = ("szopa", "plaza", "klub")
 
 LEVELS = {
     "szopa": {
@@ -52,6 +52,14 @@ LEVELS = {
         "subtitle": "Mewy, Menele, Molo i Boss Masuj",
         "bg_key": "plaza",
         "boss_name": "BOSS MASUJ",
+    },
+    "klub": {
+        "id": "klub",
+        "name": "ROZDZIAŁ 3: KLUB PUNKOWY",
+        "short_name": "3. KLUB",
+        "subtitle": "3 Punków i Finałowy Boss Kamil Destiny",
+        "bg_key": "klub",
+        "boss_name": "KAMIL DESTINY",
     },
 }
 
@@ -311,4 +319,10 @@ MASUJ_QUOTES = {
     "intro": "Masuj? Masuj mi jaja?",
     "drunk": "Ale się najebałem",
     "prometheus": "Prometeusz cie ukarał",
+}
+
+KAMIL_QUOTES = {
+    "matura": "Zaraz mam maturę, ale gram koncert!",
+    "rap": "Jebać rap!",
+    "acdc": "Kocham AC/DC!",
 }

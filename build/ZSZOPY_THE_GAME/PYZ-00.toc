@@ -60,6 +60,10 @@
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE GAME/Pliki '
    'gry/boss.py',
    'PYMODULE'),
+  ('boss_kamil',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE GAME/Pliki '
+   'gry/boss_kamil.py',
+   'PYMODULE'),
   ('boss_masuj',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE GAME/Pliki '
    'gry/boss_masuj.py',
@@ -219,6 +223,10 @@
   ('enemy_beach',
    '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE GAME/Pliki '
    'gry/enemy_beach.py',
+   'PYMODULE'),
+  ('enemy_club',
+   '/Users/mateuszolszewskimacbookpro/Desktop/ZSZOPY THE GAME/Pliki '
+   'gry/enemy_club.py',
    'PYMODULE'),
   ('fnmatch',
    '/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/fnmatch.py',

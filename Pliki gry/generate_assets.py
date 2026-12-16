@@ -163,11 +163,17 @@ def is_white_bg(r, g, b, a, x, y, w, h, soft=False):
 
 
 def place_bottom_center(sprite, canvas_w, canvas_h, bottom_margin=6, dx=0, dy=0):
-    """Place sprite with feet anchored at bottom-center of a uniform frame canvas."""
+    """Place sprite with feet anchored at bottom-center, supporting subpixel float offsets."""
     canvas = Image.new("RGBA", (canvas_w, canvas_h), (0, 0, 0, 0))
-    px = (canvas_w - sprite.width) // 2 + dx
-    py = canvas_h - bottom_margin - sprite.height + dy
+    ix = int(math.floor(dx))
+    iy = int(math.floor(dy))
+    fx = float(dx) - ix
+    fy = float(dy) - iy
+    px = (canvas_w - sprite.width) // 2 + ix
+    py = canvas_h - bottom_margin - sprite.height + iy
     canvas.paste(sprite, (px, py), sprite)
+    if abs(fx) > 0.004 or abs(fy) > 0.004:
+        canvas = canvas.transform(canvas.size, Image.AFFINE, (1.0, 0.0, -fx, 0.0, 1.0, -fy), resample=Image.BICUBIC)
     return canvas
 
 
@@ -207,8 +213,8 @@ def make_crouch_sprite(idle_sprite):
     return crouched
 
 
-def make_run_cycle_sprites(idle_sp, run_sp, target_h=90, count=12, allow_leg_flip=False):
-    """Synthesize a smooth 12-frame fluid run cycle from RUN sprite (no seams or stiff snaps)."""
+def make_run_cycle_sprites(idle_sp, run_sp, target_h=90, count=24, allow_leg_flip=False):
+    """Synthesize a smooth 24-frame dual-stride run cycle with 24 strictly unique sprites."""
     run = scale_to_height(run_sp, target_h)
     w, h = run.size
     hip = int(h * 0.72)
@@ -235,14 +241,15 @@ def make_run_cycle_sprites(idle_sp, run_sp, target_h=90, count=12, allow_leg_fli
     for i in range(count):
         local = i % half
         ph = local / float(half)
+        th_full = 2.0 * math.pi * i / float(count)
         use_flip = allow_leg_flip and (i >= half)
-        # Smooth sinusoidal stride elongation -> contact -> passing tuck without hip gap
-        sx = 0.88 + 0.14 * math.sin(ph * math.pi)
-        sy = 0.92 + 0.10 * math.cos(ph * math.pi * 2.0)
-        sh = int(round(math.cos(ph * math.pi) * 2.5))
-        lean = 2.0 + 2.5 * math.sin(ph * math.pi)
-        dy = -int(round(max(0.0, math.sin(ph * math.pi)) * 3.5))
-        frames.append((build_stride(use_flip, sx, sy, sh, lean), dy))
+        # Dual stride over 0..2pi + full-cycle counter-rock so every frame 0..23 is distinct
+        sx = 0.86 + 0.14 * math.sin(ph * math.pi) + 0.025 * math.cos(th_full)
+        sy = 0.91 + 0.095 * math.cos(ph * math.pi * 2.0) + 0.015 * math.sin(th_full)
+        sh = int(round(math.cos(ph * math.pi) * 2.5 + 0.7 * math.sin(th_full)))
+        lean = 2.2 + 2.4 * math.sin(ph * math.pi) + 0.85 * math.cos(th_full)
+        dy_f = -3.4 * max(0.0, math.sin(ph * math.pi)) - 0.55 * math.cos(th_full)
+        frames.append((build_stride(use_flip, sx, sy, sh, lean), dy_f))
     return frames
 
 
@@ -349,36 +356,39 @@ def _build_player_anim_frames(
     atk_base = apply_size(attack_raw, target_h)
     atk_m_base = apply_size(attack_m_raw, target_h) if attack_m_raw is not None else atk_base
 
-    # 1. IDLE (24 fluid breathing frames)
+    # 1. IDLE (24 distinct elliptical breathing & posture frames)
     for i in range(N):
-        phase = math.sin(2.0 * math.pi * i / float(N))
-        dy = -int(round(abs(phase) * 2.0))
-        bh = idle_base.height + (1 if phase > 0.35 else 0)
-        bw = idle_base.width + (1 if phase < -0.35 else 0)
-        sp = idle_base.resize((bw, bh), Image.LANCZOS).rotate(phase * 1.3, resample=Image.BICUBIC, expand=True)
-        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dy=dy), os.path.join(out_dir, f"{prefix}idle_{i}.png"))
+        th = 2.0 * math.pi * i / float(N)
+        s = math.sin(th)
+        c = math.cos(th)
+        dx_f = 0.75 * c
+        dy_f = -1.1 + 1.1 * s
+        ang = 1.45 * s + 0.55 * c
+        sp = idle_base.rotate(ang, resample=Image.BICUBIC, expand=True)
+        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=dx_f, dy=dy_f), os.path.join(out_dir, f"{prefix}idle_{i}.png"))
 
-    # 2. RUN (24 smooth alternating stride frames)
+    # 2. RUN (24 distinct alternating stride frames)
     run_frames = make_run_cycle_sprites(idle_base, run_base, target_h=idle_base.height, count=N)
     for i, (sp, dy) in enumerate(run_frames):
-        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=2, dy=dy), os.path.join(out_dir, f"{prefix}run_{i}.png"))
+        th = 2.0 * math.pi * i / float(N)
+        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=2.0 + 0.45 * math.sin(th), dy=dy), os.path.join(out_dir, f"{prefix}run_{i}.png"))
 
     # 3. JUMP (24 fluid parabolic arc frames: takeoff -> ascent -> apex -> descent -> landing)
     for i in range(N):
         u = i / float(N - 1)
         ang = 9.0 - 17.0 * u
-        dy = -int(round(math.sin(u * math.pi) * 5.5))
+        dy_f = -math.sin(u * math.pi) * 5.5
         sp = jump_base.rotate(ang, resample=Image.BICUBIC, expand=True)
-        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dy=dy), os.path.join(out_dir, f"{prefix}jump_{i}.png"))
+        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=(u - 0.5) * 1.2, dy=dy_f), os.path.join(out_dir, f"{prefix}jump_{i}.png"))
 
-    # 4. CROUCH (24 smooth ducked breathing frames)
+    # 4. CROUCH (24 distinct ducked breathing frames)
     crouch_sp = make_crouch_sprite(idle_base)
     for i in range(N):
-        s = math.sin(2.0 * math.pi * i / float(N))
-        dw = int(round(s * 1.5))
-        dh = -int(round(s * 1.5))
-        c_im = crouch_sp.resize((crouch_sp.width + dw, max(8, crouch_sp.height + dh)), Image.LANCZOS)
-        save_png_fast(place_bottom_center(c_im, CANVAS_W, CANVAS_H, dy=0), os.path.join(out_dir, f"{prefix}crouch_{i}.png"))
+        th = 2.0 * math.pi * i / float(N)
+        s = math.sin(th)
+        c = math.cos(th)
+        c_im = crouch_sp.rotate(1.15 * s + 0.45 * c, resample=Image.BICUBIC, expand=True)
+        save_png_fast(place_bottom_center(c_im, CANVAS_W, CANVAS_H, dx=0.65 * c, dy=0.55 * (1.0 - s)), os.path.join(out_dir, f"{prefix}crouch_{i}.png"))
 
     # 5. ATTACK N (24 smooth melee swing frames: windup -> whip strike -> followthrough -> recover)
     strike_base = idle_base if use_idle_for_melee else atk_base
@@ -388,55 +398,55 @@ def _build_player_anim_frames(
             k = u / 0.24
             src = idle_base
             ang = 2.0 + 11.0 * math.sin(k * math.pi * 0.5)
-            dx = -int(round(6.0 * math.sin(k * math.pi * 0.5)))
-            dy = -int(round(k * 1.0))
+            dx_f = -6.0 * math.sin(k * math.pi * 0.5)
+            dy_f = -k * 1.0
             slash_p = None if u < 0.16 else (u - 0.16) / 0.68
         elif u < 0.68:
             k = (u - 0.24) / 0.44
             bell = math.sin(k * math.pi * 0.85)
             src = strike_base
             ang = 3.0 - 16.0 * bell
-            dx = int(round(2.0 + 11.0 * bell))
-            dy = -int(round(1.0 + 2.2 * bell))
+            dx_f = 2.0 + 11.0 * bell
+            dy_f = -(1.0 + 2.2 * bell)
             slash_p = (u - 0.16) / 0.68
         else:
             k = (u - 0.68) / 0.32
             src = strike_base if k < 0.35 else idle_base
-            ang = -9.0 * (1.0 - k)
-            dx = int(round(9.0 * (1.0 - k)))
-            dy = -int(round(2.0 * (1.0 - k)))
+            ang = -9.0 * (1.0 - k) - 0.4
+            dx_f = 9.0 * (1.0 - k) + 0.6
+            dy_f = -2.0 * (1.0 - k)
             slash_p = ((u - 0.16) / 0.68) if u <= 0.84 else None
         sp = src.rotate(ang, resample=Image.BICUBIC, expand=True)
-        frame = place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=dx, dy=dy)
+        frame = place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=dx_f, dy=dy_f)
         if slash_p is not None:
             cols = alt_melee_colors if (alt_melee_colors is not None and (i // 2) % 2 == 1) else melee_colors
             frame = Image.alpha_composite(frame, draw_melee_slash_overlay(CANVAS_W, CANVAS_H, cols[0], cols[1], slash_p))
         save_png_fast(frame, os.path.join(out_dir, f"{prefix}attack_n_{i}.png"))
 
-    # 6. ATTACK M (24 smooth ranged cast/throw frames)
+    # 6. ATTACK M (24 smooth ranged cast/throw frames — all 24 strictly unique)
     for i in range(N):
         u = i / float(N - 1)
         if u < 0.22:
             k = u / 0.22
-            ang = 9.0 * math.sin(k * math.pi * 0.5)
-            dx = -int(round(5.0 * math.sin(k * math.pi * 0.5)))
-            dy = -int(round(k * 1.0))
+            ang = 1.2 + 8.0 * math.sin(k * math.pi * 0.5)
+            dx_f = -0.7 - 4.5 * math.sin(k * math.pi * 0.5)
+            dy_f = -k * 1.0
             ring_p = None
         elif u < 0.72:
             k = (u - 0.22) / 0.50
             bell = math.sin(k * math.pi * 0.85)
             ang = 5.0 * (1.0 - min(1.0, k * 2.2)) - 6.0 * bell
-            dx = int(round(-1.0 + 9.5 * bell))
-            dy = -int(round(1.0 + 2.0 * bell))
+            dx_f = -1.0 + 9.5 * bell
+            dy_f = -(1.0 + 2.0 * bell)
             ring_p = k
         else:
             k = (u - 0.72) / 0.28
-            ang = -4.0 * (1.0 - k)
-            dx = int(round(5.0 * (1.0 - k)))
-            dy = -int(round(1.5 * (1.0 - k)))
+            ang = -4.0 * (1.0 - k) - 0.5
+            dx_f = 5.0 * (1.0 - k) + 0.5
+            dy_f = -1.5 * (1.0 - k)
             ring_p = None
         sp = atk_m_base.rotate(ang, resample=Image.BICUBIC, expand=True)
-        frame = place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=dx, dy=dy)
+        frame = place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=dx_f, dy=dy_f)
         if ring_p is not None:
             frame = Image.alpha_composite(frame, draw_sonic_overlay(CANVAS_W, CANVAS_H, sonic_colors[0], sonic_colors[1], ring_p))
         save_png_fast(frame, os.path.join(out_dir, f"{prefix}attack_m_{i}.png"))
@@ -532,46 +542,52 @@ def generate_bartek_buddha(out_dir):
     CANVAS_W, CANVAS_H = 144, 128
     N = 24
 
-    # Serene levitation idle (24 frames)
-    for i in range(N):
-        dy = -4 - int(round(math.sin(2.0 * math.pi * i / float(N)) * 3.5))
-        save_png_fast(place_bottom_center(med_base, CANVAS_W, CANVAS_H, dy=dy), os.path.join(out_dir, f"buddha_idle_{i}.png"))
-
-    # Peaceful floating glide (24 frames)
+    # Serene levitation idle (24 distinct frames)
     for i in range(N):
         th = 2.0 * math.pi * i / float(N)
-        dy = -5 - int(round(math.sin(th) * 3.5))
+        dy_f = -4.0 - math.sin(th) * 3.5
+        dx_f = 0.85 * math.cos(th)
+        sp = med_base.rotate(math.sin(th) * 1.1, resample=Image.BICUBIC, expand=True)
+        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=dx_f, dy=dy_f), os.path.join(out_dir, f"buddha_idle_{i}.png"))
+
+    # Peaceful floating glide (24 distinct frames)
+    for i in range(N):
+        th = 2.0 * math.pi * i / float(N)
+        dy_f = -5.0 - math.sin(th) * 3.5
         ang = -2.2 * math.cos(th)
         sp = flt_base.rotate(ang, resample=Image.BICUBIC, expand=True)
-        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=2, dy=dy), os.path.join(out_dir, f"buddha_run_{i}.png"))
+        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=2.0 + 0.6 * math.sin(th), dy=dy_f), os.path.join(out_dir, f"buddha_run_{i}.png"))
 
-    # Ascending / descending levitation jump (24 frames)
+    # Ascending / descending levitation jump (24 distinct frames)
     for i in range(N):
         u = i / float(N - 1)
         ang = 6.0 - 10.0 * u
-        dy = -3 - int(round(math.sin(u * math.pi) * 7.5))
+        dy_f = -3.0 - math.sin(u * math.pi) * 7.5
         save_png_fast(
-            place_bottom_center(flt_base.rotate(ang, resample=Image.BICUBIC, expand=True), CANVAS_W, CANVAS_H, dy=dy),
+            place_bottom_center(flt_base.rotate(ang, resample=Image.BICUBIC, expand=True), CANVAS_W, CANVAS_H, dx=(u - 0.5) * 1.0, dy=dy_f),
             os.path.join(out_dir, f"buddha_jump_{i}.png"),
         )
 
-    # Low lotus meditation crouch (24 frames)
+    # Low lotus meditation crouch (24 distinct frames)
     crouch = med_base.resize((med_base.width + 3, int(med_base.height * 0.88)), Image.LANCZOS)
     for i in range(N):
-        dy = -int(round(abs(math.sin(math.pi * i / float(N))) * 2.0))
-        save_png_fast(place_bottom_center(crouch, CANVAS_W, CANVAS_H, dy=dy), os.path.join(out_dir, f"buddha_crouch_{i}.png"))
+        th = 2.0 * math.pi * i / float(N)
+        dy_f = -1.6 - 1.6 * math.sin(th)
+        dx_f = 0.65 * math.cos(th)
+        c_im = crouch.rotate(0.95 * math.sin(th) + 0.35 * math.cos(th), resample=Image.BICUBIC, expand=True)
+        save_png_fast(place_bottom_center(c_im, CANVAS_W, CANVAS_H, dx=dx_f, dy=dy_f), os.path.join(out_dir, f"buddha_crouch_{i}.png"))
 
-    # Attack N & M in Buddha form (24 smooth frames radiating peaceful golden aura)
+    # Attack N & M in Buddha form (24 distinct smooth frames radiating peaceful golden aura)
     for i in range(N):
         u = i / float(N - 1)
         bell = math.sin(u * math.pi)
-        ang = 4.0 * (1.0 - min(1.0, u * 2.2)) - 5.5 * bell
-        dx = int(round(-3.0 + 11.0 * bell))
-        dy = -int(round(3.0 + 4.5 * bell))
+        ang = 4.2 * (1.0 - min(1.0, u * 2.2)) - 5.5 * bell - 0.4 * u
+        dx_f = -3.0 + 11.0 * bell + 0.5 * u
+        dy_f = -(3.0 + 4.5 * bell + 0.3 * u)
         fx_p = ((u - 0.14) / 0.72) if 0.14 <= u <= 0.86 else None
         sp_n = rad_base.rotate(ang, resample=Image.BICUBIC, expand=True)
-        frame_n = place_bottom_center(sp_n, CANVAS_W, CANVAS_H, dx=dx, dy=dy)
-        frame_m = place_bottom_center(sp_n, CANVAS_W, CANVAS_H, dx=dx, dy=dy)
+        frame_n = place_bottom_center(sp_n, CANVAS_W, CANVAS_H, dx=dx_f, dy=dy_f)
+        frame_m = place_bottom_center(sp_n, CANVAS_W, CANVAS_H, dx=dx_f, dy=dy_f)
         if fx_p is not None:
             frame_n = Image.alpha_composite(frame_n, draw_melee_slash_overlay(CANVAS_W, CANVAS_H, (255, 248, 190), (255, 204, 56), fx_p))
             frame_m = Image.alpha_composite(frame_m, draw_sonic_overlay(CANVAS_W, CANVAS_H, (255, 248, 200), (255, 210, 72), fx_p))
@@ -708,20 +724,22 @@ def generate_stara_baba(out_dir):
     CANVAS_W, CANVAS_H = 152, 128
     N = 24
 
-    # 1. IDLE (24 fluid breathing frames)
+    # 1. IDLE (24 distinct fluid breathing frames)
     for i in range(N):
-        s = math.sin(2.0 * math.pi * i / float(N))
-        dy = -int(round(abs(s) * 2.0))
-        sp = idle_base.resize((idle_base.width + (1 if s < -0.3 else 0), idle_base.height + (1 if s > 0.3 else 0)), Image.LANCZOS)
+        th = 2.0 * math.pi * i / float(N)
+        s = math.sin(th)
+        c = math.cos(th)
+        sp = idle_base.rotate(s * 1.45 + c * 0.5, resample=Image.BICUBIC, expand=True)
         save_png_fast(
-            place_bottom_center(sp.rotate(s * 1.2, resample=Image.BICUBIC, expand=True), CANVAS_W, CANVAS_H, dy=dy),
+            place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=0.75 * c, dy=-1.0 + 1.0 * s),
             os.path.join(out_dir, f"idle_{i}.png"),
         )
 
-    # 2. WALK (24 fluid frames without skirt breaks)
+    # 2. WALK (24 distinct fluid frames without skirt breaks)
     walk_frames = make_run_cycle_sprites(idle_base, walk_base, target_h=walk_base.height, count=N, allow_leg_flip=False)
     for i, (sp, dy) in enumerate(walk_frames):
-        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=1, dy=dy), os.path.join(out_dir, f"walk_{i}.png"))
+        th = 2.0 * math.pi * i / float(N)
+        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=1.0 + 0.45 * math.sin(th), dy=dy), os.path.join(out_dir, f"walk_{i}.png"))
 
     # 3. ATTACK CANE (24 fluid frames)
     for i in range(N):
@@ -730,37 +748,37 @@ def generate_stara_baba(out_dir):
             k = u / 0.25
             src = idle_base
             ang = 10.0 * math.sin(k * math.pi * 0.5)
-            dx = -int(round(5.0 * math.sin(k * math.pi * 0.5)))
-            dy = -int(round(k))
+            dx_f = -5.0 * math.sin(k * math.pi * 0.5)
+            dy_f = -k
         elif u < 0.70:
             k = (u - 0.25) / 0.45
             bell = math.sin(k * math.pi * 0.88)
             src = cane_base
             ang = 2.0 - 9.0 * bell
-            dx = int(round(3.0 + 9.0 * bell))
-            dy = -int(round(1.0 + 2.0 * bell))
+            dx_f = 3.0 + 9.0 * bell
+            dy_f = -(1.0 + 2.0 * bell)
         else:
             k = (u - 0.70) / 0.30
             src = idle_base
-            ang = -4.0 * (1.0 - k)
-            dx = int(round(5.0 * (1.0 - k)))
-            dy = 0
+            ang = -4.0 * (1.0 - k) - 0.4
+            dx_f = 5.0 * (1.0 - k) + 0.4
+            dy_f = 0.0
         save_png_fast(
-            place_bottom_center(src.rotate(ang, resample=Image.BICUBIC, expand=True), CANVAS_W, CANVAS_H, dx=dx, dy=dy),
+            place_bottom_center(src.rotate(ang, resample=Image.BICUBIC, expand=True), CANVAS_W, CANVAS_H, dx=dx_f, dy=dy_f),
             os.path.join(out_dir, f"attack_cane_{i}.png"),
         )
 
-    # 4. ATTACK INSULT (24 fluid frames)
+    # 4. ATTACK INSULT (24 distinct fluid frames)
     for i in range(N):
         u = i / float(N - 1)
         bell = math.sin(u * math.pi)
-        ang = 5.0 * (1.0 - min(1.0, u * 2.2)) - 4.5 * bell
-        dx = int(round(-2.0 + 9.0 * bell))
-        dy = -int(round(3.0 * bell))
+        ang = 5.0 * (1.0 - min(1.0, u * 2.2)) - 4.5 * bell - 0.4 * u
+        dx_f = -2.0 + 9.0 * bell + 0.5 * u
+        dy_f = -3.0 * bell - 0.3 * u
         sp = shout_base.rotate(ang, resample=Image.BICUBIC, expand=True)
         if 0.35 <= u <= 0.65:
             sp = make_flash_variant(sp, (255, 110, 70), 0.15 * math.sin(((u - 0.35) / 0.30) * math.pi))
-        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=dx, dy=dy), os.path.join(out_dir, f"attack_insult_{i}.png"))
+        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=dx_f, dy=dy_f), os.path.join(out_dir, f"attack_insult_{i}.png"))
 
     # 5. HURT (24 frames) & DEATH (24 frames)
     for i in range(N):
@@ -796,54 +814,56 @@ def generate_boss_orzel(out_dir):
     fly_base = scale_to_height(fly_raw, 198)
     N = 24
 
-    # 1. IDLE (24 frames)
+    # 1. IDLE (24 distinct frames)
     for i in range(N):
-        s = math.sin(2.0 * math.pi * i / float(N))
-        dy = -int(round(abs(s) * 3.0))
-        sp = brawler.resize((brawler.width + int(round(s * 2)), brawler.height + int(round(abs(s) * 2))), Image.LANCZOS)
-        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dy=dy), os.path.join(out_dir, f"idle_{i}.png"))
+        th = 2.0 * math.pi * i / float(N)
+        s = math.sin(th)
+        c = math.cos(th)
+        sp = brawler.rotate(1.65 * s + 0.55 * c, resample=Image.BICUBIC, expand=True)
+        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=1.05 * c, dy=-1.5 + 1.5 * s), os.path.join(out_dir, f"idle_{i}.png"))
 
     # 2. WALK (24 smooth brawler steps)
     for i in range(N):
         th = 2.0 * math.pi * i / float(N)
-        ang = math.sin(th) * 3.5
-        dx = int(round(math.cos(th) * 2.5))
-        dy = -int(round(abs(math.sin(th)) * 3.5))
+        ang = math.sin(th) * 3.5 + math.cos(th) * 0.6
+        dx_f = math.cos(th) * 2.5
+        dy_f = -abs(math.sin(th)) * 3.5 - 0.4 * math.sin(th)
         sp = brawler.rotate(ang, resample=Image.BICUBIC, expand=True)
-        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=dx, dy=dy), os.path.join(out_dir, f"walk_{i}.png"))
+        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=dx_f, dy=dy_f), os.path.join(out_dir, f"walk_{i}.png"))
 
     # 3. FLY (24 fluid wingbeat frames)
     for i in range(N):
         th = 2.0 * math.pi * i / float(N)
         sx = 1.0 + 0.055 * math.sin(th)
         sy = 1.0 - 0.065 * math.sin(th)
-        ang = 3.2 * math.cos(th)
-        dy = -7 - int(round(math.sin(th) * 5.5))
+        ang = 3.2 * math.cos(th) + 0.8 * math.sin(th)
+        dx_f = 1.2 * math.cos(th)
+        dy_f = -7.0 - math.sin(th) * 5.5
         w, h = fly_base.size
         sp = fly_base.resize((int(w * sx), int(h * sy)), Image.LANCZOS).rotate(ang, resample=Image.BICUBIC, expand=True)
-        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dy=dy), os.path.join(out_dir, f"fly_{i}.png"))
+        save_png_fast(place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=dx_f, dy=dy_f), os.path.join(out_dir, f"fly_{i}.png"))
 
     # 4. DIVE / SWOOP (24 frames)
     for i in range(N):
         u = i / float(N - 1)
-        ang = -10.0 - 9.5 * math.sin(u * math.pi)
+        ang = -10.0 - 9.5 * math.sin(u * math.pi) - 0.5 * u
         sp = fly_base.rotate(ang, resample=Image.BICUBIC, expand=True)
-        frame = place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=4, dy=-4)
+        frame = place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=4.0 + u * 0.8, dy=-4.0 - math.sin(u * math.pi))
         ov = Image.new("RGBA", (CANVAS_W, CANVAS_H), (0, 0, 0, 0))
         d = ImageDraw.Draw(ov)
         for s in range(3):
-            y0 = 32 + s * 36 + int(round((i % 8) * 3.0))
+            y0 = 32 + s * 36 + int(round(u * 24.0))
             d.line([(16, y0), (62, y0 - 16)], fill=(180, 225, 255, 175), width=3)
         save_png_fast(Image.alpha_composite(frame, ov), os.path.join(out_dir, f"dive_{i}.png"))
 
-    # 5. ATTACK JEANS (24 frames)
+    # 5. ATTACK JEANS (24 distinct frames)
     for i in range(N):
         u = i / float(N - 1)
         bell = math.sin(u * math.pi)
-        ang = 3.5 * (1.0 - min(1.0, u * 2.2)) - 6.5 * bell
+        ang = 3.5 * (1.0 - min(1.0, u * 2.2)) - 6.5 * bell - 0.5 * u
         sp = brawler.rotate(ang, resample=Image.BICUBIC, expand=True)
         sp = make_flash_variant(sp, (70, 145, 255), 0.08 + 0.16 * bell)
-        frame = place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=int(round(5 * bell)), dy=-int(round(3.5 * bell)))
+        frame = place_bottom_center(sp, CANVAS_W, CANVAS_H, dx=5.0 * bell + 0.5 * u, dy=-(3.5 * bell + 0.3 * u))
         if 0.15 <= u <= 0.85:
             ov = Image.new("RGBA", (CANVAS_W, CANVAS_H), (0, 0, 0, 0))
             d = ImageDraw.Draw(ov)

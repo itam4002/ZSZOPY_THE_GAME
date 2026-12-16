@@ -29,6 +29,8 @@ class Projectile:
         explode_radius=0,
         explode_damage=0,
         explode_on_end=False,
+        ignore_defense=False,
+        stun_dur=0.0,
     ):
         self.owner = owner  # "player" or "enemy"
         self.kind = kind
@@ -48,6 +50,8 @@ class Projectile:
         self.explode_radius = explode_radius
         self.explode_damage = explode_damage
         self.explode_on_end = explode_on_end
+        self.ignore_defense = ignore_defense
+        self.stun_dur = stun_dur
         self.pending_explosion = False
         self.exploded = False
         self.hit_ids = set()
@@ -79,9 +83,12 @@ class Projectile:
             "shockwave": (36, 44),
             "mewa_poop": (16, 20),
             "bottle": (24, 32),
+            "molotov": (32, 32),
             "szlug": (28, 12),
             "vodka_splash": (28, 28),
             "fire_orb": (28, 28),
+            "thunder_wave": (50, 62),
+            "thunder_bolt": (72, 30),
         }
         if kind == "insult":
             est_w = max(72, len(text or "!@#") * 12 + 20)
@@ -156,14 +163,27 @@ class Projectile:
                 self.trigger_explosion()
             return
         else:
+            prev_bottom = self.rect.bottom
             self.vy += self.gravity * dt
             self.x += self.vx * dt
             self.y += self.vy * dt
             self.rect.center = (int(self.x), int(self.y))
 
         # Collisions against solid geometry
-        if self.kind == "shockwave":
+        if self.kind in ("shockwave", "thunder_wave", "thunder_bolt"):
             pass
+        elif self.kind == "molotov":
+            for block in solid_rects:
+                if self.rect.colliderect(block):
+                    self.trigger_explosion()
+                    break
+            if self.life > 0 and self.vy > 0:
+                for plat in oneway_rects:
+                    if prev_bottom <= plat.top + 12 and self.rect.colliderect(plat):
+                        self.rect.bottom = plat.top
+                        self.y = float(self.rect.centery)
+                        self.trigger_explosion()
+                        break
         elif self.kind in ("bitcoin", "mega_bitcoin"):
             for block in solid_rects:
                 if self.rect.colliderect(block):
@@ -347,6 +367,16 @@ class Projectile:
             spun = pygame.transform.rotate(b_surf, ang)
             surface.blit(spun, (cx - spun.get_width() // 2, cy - spun.get_height() // 2))
 
+        elif self.kind == "molotov":
+            m_icon = assets.icons.get("molotov")
+            if m_icon is not None:
+                ang = -(self.age * 460.0 * facing) % 360.0
+                spun = pygame.transform.rotate(m_icon, ang)
+                surface.blit(spun, (cx - spun.get_width() // 2, cy - spun.get_height() // 2))
+            else:
+                pygame.draw.circle(surface, (255, 118, 32), (cx, cy), 12)
+                pygame.draw.circle(surface, COL_GOLD, (cx, cy - 6), 6)
+
         elif self.kind == "szlug":
             sz = pygame.Surface((30, 12), pygame.SRCALPHA)
             pygame.draw.rect(sz, (218, 152, 74), (1, 3, 8, 6))
@@ -367,3 +397,34 @@ class Projectile:
         elif self.kind == "fire_orb":
             pygame.draw.circle(surface, (255, 96, 24), (cx, cy), 12)
             pygame.draw.circle(surface, (255, 214, 64), (cx, cy), 6)
+
+        elif self.kind == "thunder_wave":
+            # AC/DC Solo Gromu sonic-electric shockwave ring + glowing rock note
+            for i, col in enumerate(((236, 46, 52), (255, 198, 48), COL_WHITE)):
+                off = i * 7 * facing
+                rect = pygame.Rect(cx - 22 + off, cy - 28 + i * 4, 44, 56 - i * 8)
+                start_a = -1.15 if facing > 0 else math.pi - 1.15
+                end_a = 1.15 if facing > 0 else math.pi + 1.15
+                pygame.draw.arc(surface, col, rect, start_a, end_a, max(2, 5 - i))
+            # Rock sixteenth-note emblem inside wave
+            nx = cx - 4 * facing
+            ny = cy + 4
+            pygame.draw.circle(surface, (236, 46, 52), (nx, ny), 5)
+            pygame.draw.line(surface, COL_GOLD, (nx + 4, ny), (nx + 4, ny - 16), 3)
+            pygame.draw.line(surface, COL_GOLD, (nx + 4, ny - 16), (nx + 12, ny - 11), 3)
+
+        elif self.kind == "thunder_bolt":
+            # Piercing Thunderstruck jagged lightning beam
+            j1 = int(math.sin(self.age * 46.0) * 7)
+            j2 = int(math.cos(self.age * 52.0) * 7)
+            pts = [
+                (cx - 34 * facing, cy - 3 + j1),
+                (cx - 14 * facing, cy + 8 - j2),
+                (cx + 4 * facing, cy - 9 + j1),
+                (cx + 20 * facing, cy + 5 + j2),
+                (cx + 36 * facing, cy),
+            ]
+            pygame.draw.lines(surface, (238, 48, 54), False, pts, 7)
+            pygame.draw.lines(surface, COL_GOLD, False, pts, 4)
+            pygame.draw.lines(surface, COL_WHITE, False, pts, 2)
+            pygame.draw.circle(surface, COL_WHITE, (cx + 32 * facing, cy), 6)

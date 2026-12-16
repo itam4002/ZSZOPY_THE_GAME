@@ -135,6 +135,9 @@ class Game:
                     elif event.key == pygame.K_2:
                         self.selected_level = LEVEL_ORDER[1]
                         self.audio.play("coin")
+                    elif event.key == pygame.K_3:
+                        self.selected_level = LEVEL_ORDER[2]
+                        self.audio.play("coin")
                     elif event.key in (pygame.K_w, pygame.K_s, pygame.K_UP, pygame.K_DOWN):
                         idx = LEVEL_ORDER.index(self.selected_level)
                         self.selected_level = LEVEL_ORDER[(idx + 1) % len(LEVEL_ORDER)]
@@ -160,6 +163,8 @@ class Game:
                 elif self.state in ("VICTORY", "GAME_OVER"):
                     if self.state == "VICTORY" and self.selected_level == "szopa" and event.key in (pygame.K_RETURN, pygame.K_n):
                         self.start_level(self.selected_char, "plaza")
+                    elif self.state == "VICTORY" and self.selected_level == "plaza" and event.key in (pygame.K_RETURN, pygame.K_n):
+                        self.start_level(self.selected_char, "klub")
                     elif event.key in (pygame.K_RETURN, pygame.K_r):
                         self.start_level(self.selected_char, self.selected_level)
                     elif event.key == pygame.K_c:
@@ -229,6 +234,8 @@ class Game:
             proj.pending_explosion = False
             proj.exploded = True
             self.audio.play("explosion")
+            if proj.kind == "molotov":
+                self.effects.spawn_blast(proj.x, proj.y, life=0.38)
             self.effects.trigger_shake(0.24, 9)
             self.effects.spawn_burst(proj.x, proj.y, (255, 202, 56), count=22, speed=260)
             self.effects.spawn_burst(proj.x, proj.y, (255, 86, 36), count=14, speed=180)
@@ -240,7 +247,16 @@ class Game:
                 proj.explode_radius * 2,
                 proj.explode_radius * 2,
             )
-            r_sq = proj.explode_radius * proj.explode_radius
+            if proj.owner == "enemy":
+                if self.player.alive and not self.player.is_invulnerable and id(self.player) not in proj.hit_ids and blast.colliderect(self.player.rect):
+                    dx = self.player.rect.centerx - proj.x
+                    dy = self.player.rect.centery - proj.y
+                    if dx * dx + dy * dy <= (proj.explode_radius + 30) ** 2:
+                        proj.hit_ids.add(id(self.player))
+                        knock = 1 if dx >= 0 else -1
+                        self.player.take_damage(proj.explode_damage, knock, self.audio, self.effects, ignore_defense=proj.ignore_defense)
+                continue
+
             for enemy in self.level.enemies:
                 if enemy.alive and blast.colliderect(enemy.rect):
                     dx = enemy.rect.centerx - proj.x
@@ -341,10 +357,26 @@ class Game:
             elif proj.owner == "enemy" and self.player.alive:
                 if self.player.is_invulnerable:
                     continue
-                if proj.rect.colliderect(self.player.rect):
+                if id(self.player) not in proj.hit_ids and proj.rect.colliderect(self.player.rect):
+                    proj.hit_ids.add(id(self.player))
+                    if proj.kind == "molotov":
+                        knock = 1 if proj.vx >= 0 else -1
+                        self.player.take_damage(proj.damage, knock, self.audio, self.effects, ignore_defense=proj.ignore_defense)
+                        proj.trigger_explosion()
+                        continue
                     knock = 1 if proj.vx >= 0 else -1
-                    self.player.take_damage(proj.damage, knock, self.audio, self.effects)
-                    proj.life = 0.0
+                    hit = self.player.take_damage(
+                        proj.damage,
+                        knock,
+                        self.audio,
+                        self.effects,
+                        ignore_defense=proj.ignore_defense,
+                    )
+                    if hit and proj.stun_dur > 0.0:
+                        self.player.apply_stun(proj.stun_dur, self.effects)
+                    proj.pierce -= 1
+                    if proj.pierce <= 0:
+                        proj.life = 0.0
 
         self._process_projectile_explosions()
 

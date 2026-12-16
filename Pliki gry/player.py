@@ -52,9 +52,11 @@ class Player:
         self.melee_hit_ids = set()
 
         self.hurt_timer = 0.0
+        self.stun_timer = 0.0
         self.invuln_timer = 0.0
         self.death_timer = 0.0
         self.anim_timer = 0.0
+        self.air_timer = 0.0
         self.anim_frame = 0
 
         # Unified [B] Special Ability / Transformation Mode
@@ -204,12 +206,25 @@ class Player:
         self.hp = min(self.max_hp, self.hp + amount)
         return self.hp - before
 
-    def take_damage(self, amount, knock_dir, audio, effects):
+    def apply_stun(self, duration, effects=None):
+        """Stun player briefly (e.g. Kamil Destiny's Smagnięcie Chustą)."""
+        if not self.alive or self.is_invulnerable or duration <= 0.0:
+            return False
+        self.stun_timer = max(self.stun_timer, float(duration))
+        self.attack_type = None
+        self.attack_timer = 0.0
+        if effects is not None:
+            effects.add_text(self.rect.centerx, self.rect.top - 26, "OGŁUSZONY!", (255, 214, 68), size=19, life=1.1)
+        return True
+
+    def take_damage(self, amount, knock_dir, audio, effects, ignore_defense=False):
         if not self.alive or self.invuln_timer > 0 or self.is_invulnerable:
             return False
-        if self.is_special_active:
+        if self.is_special_active and not ignore_defense:
             mult = self.special_cfg.get("damage_taken_mult", 1.0)
             amount = max(1, int(round(amount * mult)))
+        elif self.is_special_active and ignore_defense and self.special_cfg.get("damage_taken_mult", 1.0) < 1.0:
+            effects.add_text(self.rect.centerx, self.rect.top - 30, "PRZEBICIE OBRONY!", COL_CYAN, size=16, life=1.0)
 
         self.hp = max(0, self.hp - amount)
         self.invuln_timer = 0.95
@@ -284,6 +299,7 @@ class Player:
         self.special_cd = max(0.0, self.special_cd - dt)
         self.invuln_timer = max(0.0, self.invuln_timer - dt)
         self.hurt_timer = max(0.0, self.hurt_timer - dt)
+        self.stun_timer = max(0.0, self.stun_timer - dt)
         self.drop_timer = max(0.0, self.drop_timer - dt)
         self.double_tap_s = max(0.0, self.double_tap_s - dt)
         self.slow_timer = max(0.0, self.slow_timer - dt)
@@ -324,7 +340,7 @@ class Player:
                     self.slow_mult = self.special_cfg.get("post_slow_mult", 0.5)
                     effects.add_text(self.rect.centerx, self.rect.top - 22, "ZJAZD! 50% PRĘDKOŚCI (3s)", (255, 168, 72), size=17, life=1.8)
 
-        if keys[pygame.K_b]:
+        if keys[pygame.K_b] and self.stun_timer <= 0.0:
             self.activate_special_mode(audio, effects, projectiles=projectiles)
 
         if self.attack_timer > 0:
@@ -332,14 +348,17 @@ class Player:
             if self.attack_timer == 0.0:
                 self.attack_type = None
 
+        stunned = self.stun_timer > 0.0
+
         # Movement input (WASD)
         move_dir = 0
-        if keys[pygame.K_a]:
-            move_dir -= 1
-        if keys[pygame.K_d]:
-            move_dir += 1
+        if not stunned:
+            if keys[pygame.K_a]:
+                move_dir -= 1
+            if keys[pygame.K_d]:
+                move_dir += 1
 
-        s_down = keys[pygame.K_s]
+        s_down = keys[pygame.K_s] and not stunned
         s_pressed = s_down and not self.was_s_down
         self.was_s_down = s_down
 
@@ -368,15 +387,17 @@ class Player:
                 self.vx = 0.0
 
         # Jump (W)
-        w_down = keys[pygame.K_w]
+        w_down = keys[pygame.K_w] and not stunned
         if w_down and not self.was_w_down:
             self.jump_buffer = 0.12
         self.was_w_down = w_down
 
         if self.on_ground:
             self.coyote_timer = 0.10
+            self.air_timer = 0.0
         else:
             self.coyote_timer = max(0.0, self.coyote_timer - dt)
+            self.air_timer += dt
         self.jump_buffer = max(0.0, self.jump_buffer - dt)
 
         if self.jump_buffer > 0 and self.coyote_timer > 0 and self.hurt_timer <= 0:
@@ -395,7 +416,7 @@ class Player:
         melee_cd_mult = self.special_cfg.get("melee_cooldown_mult", 1.0) if self.is_special_active else 1.0
         spec_cd_mult = self.special_cfg.get("special_cooldown_mult", 1.0) if self.is_special_active else 1.0
 
-        if self.hurt_timer <= 0:
+        if self.hurt_timer <= 0 and not stunned:
             if keys[pygame.K_n] and self.melee_cd <= 0 and self.attack_type is None:
                 self.attack_type = "n"
                 self.attack_duration = max(0.14, 0.22 * melee_cd_mult)
@@ -527,10 +548,12 @@ class Player:
 
     def _get_anim_state_and_index(self):
         if not self.alive:
-            return "death", min(23, int(self.death_timer * 24))
+            return "death", min(23, int(self.death_timer * 24.0))
         if self.hurt_timer > 0:
             h_prog = max(0.0, min(0.999, 1.0 - (self.hurt_timer / 0.22)))
             return "hurt", min(23, int(h_prog * 24))
+        if self.stun_timer > 0:
+            return "hurt", int(self.anim_timer * 24.0) % 24
         if self.attack_type == "n":
             prog = max(0.0, min(0.999, 1.0 - (self.attack_timer / self.attack_duration)))
             return "attack_n", min(23, int(prog * 24))
@@ -538,12 +561,11 @@ class Player:
             prog = max(0.0, min(0.999, 1.0 - (self.attack_timer / self.attack_duration)))
             return "attack_m", min(23, int(prog * 24))
         if not self.on_ground:
-            j_prog = max(0.0, min(0.999, (self.vy + 650.0) / 1300.0))
-            return "jump", min(23, int(j_prog * 24))
+            return "jump", int(self.air_timer * 24.0) % 24
         if self.crouching:
             return "crouch", int(self.anim_timer * 24.0) % 24
         if abs(self.vx) > 25:
-            return "run", int(self.anim_timer * 34.0) % 24
+            return "run", int(self.anim_timer * 24.0) % 24
         return "idle", int(self.anim_timer * 24.0) % 24
 
     def draw(self, surface, assets, cam_x, cam_y):
@@ -569,6 +591,16 @@ class Player:
             s_badge = pygame.Surface((36, 10), pygame.SRCALPHA)
             pygame.draw.rect(s_badge, (255, 128, 42, 200), (0, 0, 36, 10), border_radius=4)
             surface.blit(s_badge, (self.rect.centerx - 18 - int(cam_x), self.rect.top - 14 - int(cam_y)))
+
+        if self.stun_timer > 0.0 and self.alive:
+            scx = self.rect.centerx - int(cam_x)
+            scy = self.rect.top - 16 - int(cam_y)
+            for k in range(3):
+                ang = self.anim_timer * 7.5 + k * (2.0 * math.pi / 3.0)
+                sx = int(scx + math.cos(ang) * 18)
+                sy = int(scy + math.sin(ang) * 6)
+                pygame.draw.circle(surface, (232, 48, 56), (sx, sy), 4)
+                pygame.draw.circle(surface, COL_GOLD, (sx, sy), 2)
 
         blink = 135 if (self.invuln_timer > 0 and not self.is_invulnerable and int(self.invuln_timer * 18) % 2 == 0 and self.alive) else 255
         draw_anchored(surface, frame, self.rect, cam_x, cam_y, bottom_margin=6, blink_alpha=blink)

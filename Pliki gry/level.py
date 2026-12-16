@@ -4,10 +4,12 @@ import math
 import pygame
 
 from boss import OrzelBoss
+from boss_kamil import KamilDestinyBoss
 from boss_masuj import MasujBoss
 from config import COL_CYAN, COL_GOLD, COL_GREEN, LEVELS, SCREEN_H, SCREEN_W, TILE_SIZE
 from enemy import StaraBaba
 from enemy_beach import Menel, Mewa
+from enemy_club import PunkBrawler, PunkMolotov, PunkRunner
 
 
 class Collectible:
@@ -87,7 +89,7 @@ class CollectibleManager:
 
 
 class Level:
-    """Multi-chapter level loader supporting 'szopa' (Chapter 1) and 'plaza' (Chapter 2)."""
+    """Multi-chapter level loader supporting 'szopa' (Ch 1), 'plaza' (Ch 2), and 'klub' (Ch 3)."""
 
     WORLD_HEIGHT = SCREEN_H
     FLOOR_Y = 624
@@ -106,7 +108,14 @@ class Level:
         self.collectibles = CollectibleManager()
         self.spawn_point = (120, self.FLOOR_Y)
 
-        if level_id == "plaza":
+        if level_id == "klub":
+            self.WORLD_WIDTH = 7200
+            self.ARENA_LEFT = 5856
+            self.ARENA_RIGHT = 7152
+            self.boss = KamilDestinyBoss(6860, self.FLOOR_Y, self.ARENA_LEFT, self.ARENA_RIGHT)
+            self._build_klub_geometry()
+            self._populate_klub_entities()
+        elif level_id == "plaza":
             self.WORLD_WIDTH = 5040
             self.ARENA_LEFT = 3744
             self.ARENA_RIGHT = 4992
@@ -287,6 +296,101 @@ class Level:
         for hx, hy in ((620, 384), (1760, 386), (2990, 378), (3640, 510)):
             self.collectibles.add_static("health", hx, hy)
 
+    def _build_klub_geometry(self):
+        self.left_wall = pygame.Rect(-24, 0, 24, SCREEN_H + 100)
+        self.right_wall = pygame.Rect(self.ARENA_RIGHT, 0, 24, SCREEN_H + 100)
+
+        # Longest level of all (WORLD_WIDTH=7200): 4 club combat sections + subwoofer pits -> Kamil Destiny Stage!
+        self._add_ground_span(0, 30, tile_name="club_floor_top", fill_name="club_floor_fill")       # 0..1440
+        self._add_ground_span(36, 58, tile_name="club_floor_top", fill_name="club_floor_fill")      # 1728..2784
+        self._add_ground_span(66, 93, tile_name="club_floor_top", fill_name="club_floor_fill")      # 3168..4464
+        self._add_ground_span(102, 122, tile_name="club_floor_top", fill_name="club_floor_fill")    # 4896..5856
+        self._add_ground_span(122, 149, tile_name="club_stage_floor", fill_name="club_floor_fill")  # 5856..7152 Stage Arena
+
+        # Solid Marshall/flight-case amp obstacles across the club floor
+        for col, h_cnt in ((9, 1), (20, 2), (28, 1), (44, 1), (54, 2), (73, 1), (82, 2), (90, 1), (109, 2)):
+            self._add_crates(col, 13, h_cnt, "club_amp_crate")
+
+        # Zone 1: Wejście i Barykadki Klubowe (x=0..1440)
+        self._add_platform(240, 520, 4, "club_amp_platform")
+        self._add_platform(500, 422, 4, "club_truss")
+        self._add_platform(800, 516, 4, "club_amp_platform")
+        self._add_platform(1080, 424, 4, "club_truss")
+
+        # Pit 1: Bass Subwoofer Gap (1440..1728)
+        self._add_platform(1456, 556, 3, "club_truss")
+        self._add_platform(1636, 492, 2, "club_truss")
+
+        # Zone 2: Parkiet Pogo & Bar (x=1728..2784)
+        self._add_platform(1840, 518, 5, "club_amp_platform")
+        self._add_platform(2120, 420, 5, "club_truss")
+        self._add_platform(2420, 514, 4, "club_amp_platform")
+
+        # Pit 2: Lighting Rig Gap (2784..3168)
+        self._add_platform(2808, 550, 3, "club_truss")
+        self._add_platform(2996, 476, 3, "club_truss")
+
+        # Zone 3: Zaplecze & Magazyn Wzmacniaczy (x=3168..4464)
+        self._add_platform(3260, 516, 4, "club_amp_platform")
+        self._add_platform(3510, 418, 4, "club_truss")
+        self._add_platform(3780, 518, 5, "club_amp_platform")
+        self._add_platform(4040, 418, 5, "club_truss")
+        self._add_platform(4300, 518, 3, "club_amp_platform")
+
+        # Pit 3: Rampa Koncertowa Gap (4464..4896)
+        self._add_platform(4488, 554, 2, "club_truss")
+        self._add_platform(4648, 482, 2, "club_truss")
+        self._add_platform(4798, 546, 2, "club_truss")
+
+        # Zone 4: Przedscenie — Ostatnia Linia Punków (x=4896..5856)
+        self._add_platform(4980, 516, 4, "club_amp_platform")
+        self._add_platform(5260, 420, 4, "club_truss")
+        self._add_platform(5540, 516, 4, "club_amp_platform")
+
+        # Final Stage Arena Platforms (Kamil Destiny boss fight!)
+        self._add_platform(5976, 516, 5, "club_amp_platform")
+        self._add_platform(6528, 516, 5, "club_amp_platform")
+        self._add_platform(6252, 418, 5, "club_truss")
+
+    def _populate_klub_entities(self):
+        self.enemies = [
+            # Zone 1
+            PunkRunner(540, self.FLOOR_Y),
+            PunkBrawler(880, self.FLOOR_Y),
+            PunkMolotov(1160, 424),
+            # Zone 2
+            PunkRunner(1920, self.FLOOR_Y),
+            PunkMolotov(2200, 420, drops_health=True),
+            PunkBrawler(2440, self.FLOOR_Y),
+            PunkRunner(2500, 514),
+            # Zone 3
+            PunkBrawler(3340, self.FLOOR_Y),
+            PunkMolotov(3580, 418),
+            PunkRunner(3860, self.FLOOR_Y),
+            PunkRunner(3900, 518),
+            PunkMolotov(4140, 418, drops_health=True),
+            PunkBrawler(4320, self.FLOOR_Y),
+            # Zone 4
+            PunkRunner(5060, self.FLOOR_Y),
+            PunkMolotov(5320, 420),
+            PunkBrawler(5480, self.FLOOR_Y, drops_health=True),
+            PunkRunner(5620, 516),
+        ]
+
+        money_coords = [
+            (280, 480), (340, 480), (540, 382), (600, 382), (860, 476), (1140, 384),
+            (1500, 516), (1665, 452),
+            (1900, 478), (1970, 478), (2180, 380), (2250, 380), (2490, 474),
+            (2860, 510), (3050, 436),
+            (3320, 476), (3570, 378), (3840, 478), (3920, 478), (4100, 378), (4180, 378), (4350, 478),
+            (4520, 514), (4680, 442), (4830, 506),
+            (5040, 476), (5320, 380), (5600, 476), (5660, 476),
+        ]
+        for mx, my in money_coords:
+            self.collectibles.add_static("money", mx, my)
+        for hx, hy in ((650, 382), (2290, 380), (3620, 378), (4840, 506), (5760, 586)):
+            self.collectibles.add_static("health", hx, hy)
+
     def refresh_collision_lists(self):
         self.solid_rects = [r for r, _ in self.solid_tiles] + [self.left_wall, self.right_wall]
         if self.gate_closed:
@@ -320,6 +424,16 @@ class Level:
             for x in range(0, SCREEN_W + 48, 48):
                 wy = sea_y + 4 + int(math.sin(t + (x + cam_x) * 0.04) * 4) - int(cam_y)
                 pygame.draw.line(surface, (118, 206, 232), (x, wy), (x + 28, wy), 3)
+        elif self.level_id == "klub":
+            # Neon rock-club basement pit glow tucked cleanly below concrete floor depth
+            pit_y = self.FLOOR_Y + 46
+            pit_rect = pygame.Rect(0, pit_y - int(cam_y), SCREEN_W, SCREEN_H - pit_y + int(cam_y) + 20)
+            pygame.draw.rect(surface, (36, 16, 28), pit_rect)
+            t = pygame.time.get_ticks() * 0.006
+            for x in range(0, SCREEN_W + 64, 64):
+                glow_col = (218, 42, 62) if int((x + cam_x * 0.2) // 64) % 2 == 0 else (238, 174, 48)
+                wy = pit_y + 10 + int(math.sin(t + (x + cam_x) * 0.05) * 3) - int(cam_y)
+                pygame.draw.line(surface, glow_col, (x + 4, wy), (x + 44, wy), 3)
 
         view = pygame.Rect(int(cam_x) - 64, int(cam_y) - 64, SCREEN_W + 128, SCREEN_H + 128)
         for rect, name in self.solid_tiles:
@@ -339,7 +453,11 @@ class Level:
             if -160 < sx < SCREEN_W + 60:
                 sy = self.FLOOR_Y - 76 - int(cam_y)
                 font = assets.get_font(15, bold=True)
-                lbl_txt = "NAMIOT BOSA ->" if self.level_id == "plaza" else "BOSS ->"
+                lbl_txt = (
+                    "SCENA BOSA ->"
+                    if self.level_id == "klub"
+                    else ("NAMIOT BOSA ->" if self.level_id == "plaza" else "BOSS ->")
+                )
                 lbl = font.render(lbl_txt, True, COL_GOLD)
                 bw = lbl.get_width() + 26
                 bx = sx - bw // 2 + 31
@@ -350,6 +468,11 @@ class Level:
 
         if self.boss.active:
             font = assets.get_font(16, bold=True)
-            arena_title = "ARENA PLAŻOWA: NAMIOT MASUJA" if self.level_id == "plaza" else "ARENA ORŁA W JEANSACH"
+            if self.level_id == "klub" or getattr(self.boss, "is_kamil", False):
+                arena_title = "FINAŁOWA SCENA: KAMIL DESTINY"
+            elif self.level_id == "plaza":
+                arena_title = "ARENA PLAŻOWA: NAMIOT MASUJA"
+            else:
+                arena_title = "ARENA ORŁA W JEANSACH"
             tag = font.render(arena_title, True, COL_CYAN)
             surface.blit(tag, (SCREEN_W // 2 - tag.get_width() // 2, 18))
